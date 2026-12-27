@@ -61,3 +61,7 @@ Only public content. Usernames are replaced by `user_001`, `user_002`, ... The A
 
 An AI assistant (Claude, Anthropic) was used to help write and explain the code and to draft documentation.
 Both members reviewed the code and can explain it.
+
+
+
+Aseel: reviewed the code and will run the vision and speech parts.
